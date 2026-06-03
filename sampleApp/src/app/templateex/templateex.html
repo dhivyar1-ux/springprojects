@@ -1,0 +1,7 @@
+<form #f="ngForm" (ngSubmit)="onSubmit(f.value)">
+      <input name="firstName" [(ngModel)]="model.firstName" #firstName="ngModel" required>
+      <div *ngIf="firstName.invalid && firstName.touched">
+        <small *ngIf="firstName.errors?.['required']">First name required</small>
+      </div>
+      <button [disabled]="f.invalid">Submit</button>
+</form>

@@ -1,0 +1,18 @@
+<h2>Posts</h2>
+<h2>Add a new Post</h2>
+<!--<form (submit)="submitPost()">
+    <input type="text" placeholder="Title" name="title" [(ngModel)] = "newPost.title">
+    <input type="text" placeholder="Body" name="body" [(ngModel)] = "newPost.body">
+    <button type="submit">Add Post</button>
+</form>-->
+<ul>
+    <li *ngFor = "let post of posts">
+        <div>
+            <strong>{{post.name}}</strong>
+            <br>
+            <strong>{{post.username}}</strong>
+            <br>
+            <strong>{{post.email}}</strong>
+        </div>
+    </li>
+</ul>

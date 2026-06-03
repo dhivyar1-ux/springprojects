@@ -1,0 +1,8 @@
+<div *ngFor="let p of products">
+  <!--  <app-product-item [item]="p" (add)="addToParentCart($event)"></app-product-item>-->
+    <app-product-item [item]="p"></app-product-item>
+</div>
+<h3>Cart Items:</h3>
+<ul>
+    <li *ngFor="let c of cart">{{c}}</li>
+</ul>

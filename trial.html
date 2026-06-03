@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Form and Media Elements Demo</title>
+</head>
+<body>
+
+  <h1>HTML5 Form and Multimedia Elements</h1>
+
+  <!-- ARTICLE TAG -->
+  <article>
+    <h2>Welcome to Our Feedback Portal</h2>
+    <p>This article explains how users can interact with modern HTML5 forms and media elements.</p>
+  </article>
+
+  <hr>
+
+  <!-- FORM START -->
+  <form action="#" method="post">
+
+    <!-- SINGLE-LINE TEXT FIELD -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <!-- EMAIL FIELD -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- PASSWORD FIELD -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <!-- DATE PICKER -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <!-- NUMBER FIELD -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="1" max="100"><br><br>
+
+    <!-- RANGE SLIDER -->
+    <label for="satisfaction">Rate Your Satisfaction:</label>
+    <input type="range" id="satisfaction" name="satisfaction" min="1" max="10"><br><br>
+
+    <!-- SEARCH FIELD -->
+    <label for="search">Search Our Site:</label>
+    <input type="search" id="search" name="search"><br><br>
+
+    <!-- TEXT AREA -->
+    <label for="comments">Comments:</label><br>
+    <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Your message here..."></textarea><br><br>
+
+    <!-- RADIO BUTTONS -->
+    <p>Gender:</p>
+    <input type="radio" id="male" name="gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label><br><br>
+
+    <!-- CHECKBOXES -->
+    <p>Hobbies:</p>
+    <input type="checkbox" id="reading" name="hobbies" value="Reading">
+    <label for="reading">Reading</label>
+    <input type="checkbox" id="traveling" name="hobbies" value="Traveling">
+    <label for="traveling">Traveling</label><br><br>
+
+    <!-- DROP-DOWN MENU -->
+    <label for="city">Choose Your City:</label>
+    <select id="city" name="city">
+      <option value="delhi">Delhi</option>
+      <option value="mumbai">Mumbai</option>
+      <option value="bangalore">Bangalore</option>
+    </select><br><br>
+
+    <!-- DATALIST -->
+    <label for="browser">Choose a Browser:</label>
+    <input list="browsers" id="browser" name="browser">
+    <datalist id="browsers">
+      <option value="Chrome">
+      <option value="Firefox">
+      <option value="Edge">
+      <option value="Safari">
+    </datalist><br><br>
+
+    <!-- FILE SELECTOR -->
+    <label for="resume">Upload Your Resume:</label>
+    <input type="file" id="resume" name="resume"><br><br>
+
+    <!-- SUBMIT AND RESET -->
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Clear Form">
+
+  </form>
+
+  <hr>
+
+  <!-- AUDIO PLAYER -->
+  <h2>Sample Audio</h2>
+  <audio controls>
+    <source src="sample.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <hr>
+
+  <!-- VIDEO PLAYER -->
+  <h2>Sample Video</h2>
+  <video width="400" controls>
+    <source src="sample.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+</body>
+</html>
